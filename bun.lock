@@ -5,7 +5,7 @@
     "": {
       "name": "@ratmath/analytic",
       "devDependencies": {
-        "@ratmath/core": "^0.12.0",
+        "@ratmath/core": "^0.12.1",
         "katex": "0.19.1",
       },
       "peerDependencies": {
@@ -14,7 +14,7 @@
     },
   },
   "packages": {
-    "@ratmath/core": ["@ratmath/core@0.12.0", "", {}, "sha512-OawO/pKtirVhq4/id9UuX+XFz98Ud2UdkJaaW8MTQSg6bHUycd4Wl59ChEDgczqVcVhxyGY/me4F1gnLpaprWw=="],
+    "@ratmath/core": ["@ratmath/core@0.12.1", "", {}, "sha512-DJRosvZvE4w20t2llU6inC9Rsbyxj3l0GEOCr3BFJyqEJU2tAWx6MLU/DEtcTaWFBKoFTw1+5QeoGAAZRlc0Qg=="],
 
     "commander": ["commander@15.1.0", "", {}, "sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ=="],
 
