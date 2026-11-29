@@ -67,7 +67,7 @@
     "access": "public"
   },
   "devDependencies": {
-    "@ratmath/core": "^0.12.0",
+    "@ratmath/core": "^0.12.1",
     "katex": "0.19.1"
   },
   "types": "index.d.ts"
